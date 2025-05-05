@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/2sucai/background.jpg</file>
+        <file>assets/2sucai/nextsong.png</file>
+        <file>assets/2sucai/openDir.png</file>
+        <file>assets/2sucai/pause.png</file>
+        <file>assets/2sucai/playing.png</file>
+        <file>assets/2sucai/playlist-order.png</file>
+        <file>assets/2sucai/playlist-random.png</file>
+        <file>assets/2sucai/playlist-repeat.png</file>
+        <file>assets/2sucai/playlist-repeatonce.png</file>
+        <file>assets/2sucai/prevsong.png</file>
+        <file>assets/2sucai/volume.png</file>
+    </qresource>
+</RCC>
