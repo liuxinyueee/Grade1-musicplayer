@@ -10,17 +10,37 @@ Widget::Widget(QWidget *parent)
     /*设置标题*/
     setWindowTitle("梦境储存地");
 
+    /*初始化按钮*/
+    initButtons();
+
+
+
+}
+
+/*设置按钮的样式*/
+void Widget::setButtonStyle(QPushButton * button,const QString &filename)
+{
     /*设置按钮大小*/
-    ui->playlistorderbtn->setFixedSize(50,50);
+    button->setFixedSize(50,50);
 
     /*按钮设置图标*/
-    ui->playlistorderbtn->setIcon(QIcon(":/assets/2sucai/playlist-order.png"));
+    button->setIcon(QIcon(filename));
 
     /*设置图标大小*/
-    ui->playlistorderbtn->setIconSize(QSize(ui->playlistorderbtn->width(),ui->playlistorderbtn->height()));
+    button->setIconSize(QSize(ui->playlistorderbtn->width(),ui->playlistorderbtn->height()));
 
     /*设置按钮背景为透明色*/
-    ui->playlistorderbtn->setStyleSheet("background-color:transparent");
+    button->setStyleSheet("background-color:transparent");
+}
+/*初始化按钮*/
+void Widget::initButtons()
+{
+    setButtonStyle(ui->playlistorderbtn,":/assets/2sucai/playlist-order.png");
+    setButtonStyle(ui->nextsongbtn,":/assets/2sucai/nextsong.png");
+    setButtonStyle(ui->opendirbtn,":/assets/2sucai/openDir.png");
+    setButtonStyle(ui->pausebtn,":/assets/2sucai/pause.png");
+    setButtonStyle(ui->prevsongbtn,":/assets/2sucai/prevsong.png");
+    setButtonStyle(ui->volumebtn,":/assets/2sucai/volume.png");
 }
 
 Widget::~Widget()

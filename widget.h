@@ -2,6 +2,8 @@
 #define WIDGET_H
 
 #include <QWidget>
+#include <QString>
+#include <QPushButton>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -16,6 +18,12 @@ class Widget : public QWidget
 public:
     Widget(QWidget *parent = nullptr);
     ~Widget();
+
+private:
+    /*设置按钮的样式*/
+    void setButtonStyle(QPushButton * button,const QString &filename);
+    /*初始化按钮*/
+    void initButtons();
 private:
     Ui::Widget *ui;
 };
