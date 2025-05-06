@@ -20,7 +20,7 @@ QT_BEGIN_NAMESPACE
 class Ui_Widget
 {
 public:
-    QWidget *widget;
+    QWidget *layoutWidget;
     QHBoxLayout *horizontalLayout_2;
     QPushButton *opendirbtn;
     QPushButton *playlistorderbtn;
@@ -33,18 +33,18 @@ public:
     {
         if (Widget->objectName().isEmpty())
             Widget->setObjectName("Widget");
-        Widget->resize(441, 537);
+        Widget->resize(450, 600);
         Widget->setMinimumSize(QSize(50, 50));
         Widget->setStyleSheet(QString::fromUtf8("*{\n"
 "border:none;\n"
 "}"));
-        widget = new QWidget(Widget);
-        widget->setObjectName("widget");
-        widget->setGeometry(QRect(0, 410, 438, 102));
-        horizontalLayout_2 = new QHBoxLayout(widget);
+        layoutWidget = new QWidget(Widget);
+        layoutWidget->setObjectName("layoutWidget");
+        layoutWidget->setGeometry(QRect(0, 460, 438, 101));
+        horizontalLayout_2 = new QHBoxLayout(layoutWidget);
         horizontalLayout_2->setObjectName("horizontalLayout_2");
         horizontalLayout_2->setContentsMargins(0, 0, 0, 0);
-        opendirbtn = new QPushButton(widget);
+        opendirbtn = new QPushButton(layoutWidget);
         opendirbtn->setObjectName("opendirbtn");
         opendirbtn->setMinimumSize(QSize(50, 50));
         opendirbtn->setMaximumSize(QSize(32, 32));
@@ -52,7 +52,7 @@ public:
 
         horizontalLayout_2->addWidget(opendirbtn);
 
-        playlistorderbtn = new QPushButton(widget);
+        playlistorderbtn = new QPushButton(layoutWidget);
         playlistorderbtn->setObjectName("playlistorderbtn");
         playlistorderbtn->setMinimumSize(QSize(50, 50));
         playlistorderbtn->setMaximumSize(QSize(32, 32));
@@ -60,28 +60,28 @@ public:
 
         horizontalLayout_2->addWidget(playlistorderbtn);
 
-        prevsongbtn = new QPushButton(widget);
+        prevsongbtn = new QPushButton(layoutWidget);
         prevsongbtn->setObjectName("prevsongbtn");
         prevsongbtn->setMinimumSize(QSize(50, 50));
         prevsongbtn->setMaximumSize(QSize(32, 32));
 
         horizontalLayout_2->addWidget(prevsongbtn);
 
-        pausebtn = new QPushButton(widget);
+        pausebtn = new QPushButton(layoutWidget);
         pausebtn->setObjectName("pausebtn");
         pausebtn->setMinimumSize(QSize(50, 50));
         pausebtn->setMaximumSize(QSize(32, 32));
 
         horizontalLayout_2->addWidget(pausebtn);
 
-        nextsongbtn = new QPushButton(widget);
+        nextsongbtn = new QPushButton(layoutWidget);
         nextsongbtn->setObjectName("nextsongbtn");
         nextsongbtn->setMinimumSize(QSize(50, 50));
         nextsongbtn->setMaximumSize(QSize(32, 32));
 
         horizontalLayout_2->addWidget(nextsongbtn);
 
-        volumebtn = new QPushButton(widget);
+        volumebtn = new QPushButton(layoutWidget);
         volumebtn->setObjectName("volumebtn");
         volumebtn->setMinimumSize(QSize(50, 50));
         volumebtn->setMaximumSize(QSize(32, 32));

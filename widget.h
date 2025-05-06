@@ -20,6 +20,9 @@ public:
     ~Widget();
 
 private:
+    /*设置背景*/
+    void setBackGround(const QString&filename);
+
     /*设置按钮的样式*/
     void setButtonStyle(QPushButton * button,const QString &filename);
     /*初始化按钮*/
