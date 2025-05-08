@@ -4,6 +4,10 @@
 #include <QWidget>
 #include <QString>
 #include <QPushButton>
+#include<QtMultimedia/QMediaPlayer>
+#include<QtMultimedia/QAudioOutput>
+#include<QFileDialog>
+
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -29,5 +33,9 @@ private:
     void initButtons();
 private:
     Ui::Widget *ui;
+
+    /*音乐播放器*/
+    QMediaPlayer * m_player;
+    QAudioOutput * m_audioOutput;
 };
 #endif // WIDGET_H

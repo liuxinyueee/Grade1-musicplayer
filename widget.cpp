@@ -14,6 +14,13 @@ Widget::Widget(QWidget *parent)
     /*设置标题*/
     setWindowTitle("梦境储存地");
 
+    /*音乐播放器*/
+    m_player = new QMediaPlayer(this);
+    m_audioOutput = new QAudioOutput(this);
+    m_player->setAudioOutput(m_audioOutput);
+    m_audioOutput->setVolume(50);
+
+
     /*固定窗口大小*/
     setFixedSize(450,600);
 
@@ -23,7 +30,12 @@ Widget::Widget(QWidget *parent)
     /*初始化按钮*/
     initButtons();
 
+    /*加载音乐*/
+    QString musicPath = "F:\\qt\\musicplayer\\assets\\music\\falling in love.mp3";
+    m_player->setSource(QUrl::fromLocalFile(musicPath));
 
+    /*播放音乐*/
+    m_player->play();
 
 }
 /*设置背景*/
