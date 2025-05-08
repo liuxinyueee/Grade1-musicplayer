@@ -12,6 +12,7 @@
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QHBoxLayout>
+#include <QtWidgets/QListWidget>
 #include <QtWidgets/QPushButton>
 #include <QtWidgets/QWidget>
 
@@ -28,6 +29,7 @@ public:
     QPushButton *playingbtn;
     QPushButton *nextsongbtn;
     QPushButton *volumebtn;
+    QListWidget *musiclist;
 
     void setupUi(QWidget *Widget)
     {
@@ -40,7 +42,7 @@ public:
 "}"));
         layoutWidget = new QWidget(Widget);
         layoutWidget->setObjectName("layoutWidget");
-        layoutWidget->setGeometry(QRect(0, 460, 438, 101));
+        layoutWidget->setGeometry(QRect(10, 500, 438, 101));
         horizontalLayout_2 = new QHBoxLayout(layoutWidget);
         horizontalLayout_2->setObjectName("horizontalLayout_2");
         horizontalLayout_2->setContentsMargins(0, 0, 0, 0);
@@ -88,6 +90,9 @@ public:
 
         horizontalLayout_2->addWidget(volumebtn);
 
+        musiclist = new QListWidget(Widget);
+        musiclist->setObjectName("musiclist");
+        musiclist->setGeometry(QRect(35, 20, 371, 131));
 
         retranslateUi(Widget);
 

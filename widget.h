@@ -35,6 +35,9 @@ private:
     void setButtonStyle(QPushButton * button,const QString &filename);
     /*初始化按钮*/
     void initButtons();
+
+    /*加载指定文件夹*/
+    void loadAppointMusicDir(QString & filepath);
 private:
     Ui::Widget *ui;
 

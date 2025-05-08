@@ -1,9 +1,18 @@
 #include "widget.h"
 #include "ui_widget.h"
 #include<QIcon>
+
 /*照片的头文件*/
 #include<QPixmap>
 #include<QPalette>
+
+/*文件信息*/
+#include<QDir>
+#include<QFile>
+#include<QFileInfo>
+
+/*对话框*/
+#include<QMessageBox>
 
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
@@ -33,6 +42,10 @@ Widget::Widget(QWidget *parent)
     /*加载音乐*/
     QString musicPath = "F:\\qt\\musicplayer\\assets\\music\\falling in love.mp3";
     m_player->setSource(QUrl::fromLocalFile(musicPath));
+
+    /*加载音乐文件夹*/
+    QString musicDir = "F:\\qt\\musicplayer\\assets\\music";
+    loadAppointMusicDir(musicDir);
 
 
 }
@@ -96,6 +109,26 @@ void Widget::handlePlaySlot()
     {
         m_player->play();
         ui->playingbtn->setIcon(QIcon(":/assets/2sucai/pause.png"));
+    }
+}
+/*加载指定文件夹*/
+void Widget::loadAppointMusicDir(QString & filepath)
+{
+    QDir dir(filepath);
+    if (dir.exists() == false)
+    {
+        QMessageBox::warning(this, "文件夹","文件夹打开失败 ");
+        return;
+    }
+    /*程序执行到这个地方就说明文件夹存在*/
+    QFileInfoList fileList = dir.entryInfoList((QDir::Files));
+    for(auto element : fileList)
+    {
+        if (element.suffix()=="mp3"||"MP3")
+        {
+            /*添加到音乐列表*/
+            ui->musiclist->addItem(element.baseName());
+        }
     }
 }
 
