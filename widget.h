@@ -15,6 +15,14 @@ class Widget;
 }
 QT_END_NAMESPACE
 
+enum PLAYMODE
+{
+    ORDER_MODE,
+    RANDOM_MODE,
+    CIRCLE_MODE,
+    LIST_MODE
+};
+
 class Widget : public QWidget
 {
     Q_OBJECT
@@ -26,6 +34,9 @@ public:
 public slots:
     /*处理播放暂停*/
     void handlePlaySlot();
+
+    /*处理播放模式*/
+    void handleModeSlot();
 
 private:
     /*设置背景*/
@@ -44,5 +55,8 @@ private:
     /*音乐播放器*/
     QMediaPlayer * m_player;
     QAudioOutput * m_audioOutput;
+
+    /*当前播放模式*/
+    PLAYMODE m_mode;
 };
 #endif // WIDGET_H

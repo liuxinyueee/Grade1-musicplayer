@@ -16,6 +16,7 @@
 
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
+    , m_mode(ORDER_MODE)
     , ui(new Ui::Widget)
 {
     ui->setupUi(this);
@@ -91,11 +92,38 @@ void Widget::initButtons()
     setButtonStyle(ui->prevsongbtn,":/assets/2sucai/prevsong.png");
     setButtonStyle(ui->volumebtn,":/assets/2sucai/volume.png");
 
+    /*信号和槽*/
     connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
+    connect(ui->playlistorderbtn,&QPushButton::clicked,this,&Widget::handleModeSlot);
 
 
 }
 
+/*处理播放模式*/
+void Widget::handleModeSlot()
+{
+    if(m_mode == ORDER_MODE)
+    {
+        m_mode = RANDOM_MODE;
+        ui->playlistorderbtn->setIcon(QIcon(":/assets/2sucai/playlist-random.png"));
+    }
+    else if (m_mode == RANDOM_MODE)
+    {
+        m_mode = CIRCLE_MODE;
+        ui->playlistorderbtn->setIcon(QIcon(":/assets/2sucai/playlist-repeatonce.png"));
+    }
+    else if (m_mode == CIRCLE_MODE)
+    {
+        m_mode =LIST_MODE;
+        ui->playlistorderbtn->setIcon(QIcon(":/assets/2sucai/playlist-repeat.png"));
+    }
+    else if (m_mode == LIST_MODE)
+    {
+        m_mode = ORDER_MODE;
+        ui->playlistorderbtn->setIcon(QIcon(":/assets/2sucai/playlist-order.png"));
+    }
+
+}
 
 /*处理播放暂停*/
 void Widget::handlePlaySlot()
