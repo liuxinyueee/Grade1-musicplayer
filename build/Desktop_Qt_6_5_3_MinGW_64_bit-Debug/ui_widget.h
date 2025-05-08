@@ -25,7 +25,7 @@ public:
     QPushButton *opendirbtn;
     QPushButton *playlistorderbtn;
     QPushButton *prevsongbtn;
-    QPushButton *pausebtn;
+    QPushButton *playingbtn;
     QPushButton *nextsongbtn;
     QPushButton *volumebtn;
 
@@ -67,12 +67,12 @@ public:
 
         horizontalLayout_2->addWidget(prevsongbtn);
 
-        pausebtn = new QPushButton(layoutWidget);
-        pausebtn->setObjectName("pausebtn");
-        pausebtn->setMinimumSize(QSize(50, 50));
-        pausebtn->setMaximumSize(QSize(32, 32));
+        playingbtn = new QPushButton(layoutWidget);
+        playingbtn->setObjectName("playingbtn");
+        playingbtn->setMinimumSize(QSize(50, 50));
+        playingbtn->setMaximumSize(QSize(32, 32));
 
-        horizontalLayout_2->addWidget(pausebtn);
+        horizontalLayout_2->addWidget(playingbtn);
 
         nextsongbtn = new QPushButton(layoutWidget);
         nextsongbtn->setObjectName("nextsongbtn");
@@ -100,7 +100,7 @@ public:
         opendirbtn->setText(QString());
         playlistorderbtn->setText(QString());
         prevsongbtn->setText(QString());
-        pausebtn->setText(QString());
+        playingbtn->setText(QString());
         nextsongbtn->setText(QString());
         volumebtn->setText(QString());
     } // retranslateUi

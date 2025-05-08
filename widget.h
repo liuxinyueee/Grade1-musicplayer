@@ -23,6 +23,10 @@ public:
     Widget(QWidget *parent = nullptr);
     ~Widget();
 
+public slots:
+    /*处理播放暂停*/
+    void handlePlaySlot();
+
 private:
     /*设置背景*/
     void setBackGround(const QString&filename);

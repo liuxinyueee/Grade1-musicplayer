@@ -34,8 +34,6 @@ Widget::Widget(QWidget *parent)
     QString musicPath = "F:\\qt\\musicplayer\\assets\\music\\falling in love.mp3";
     m_player->setSource(QUrl::fromLocalFile(musicPath));
 
-    /*播放音乐*/
-    m_player->play();
 
 }
 /*设置背景*/
@@ -76,9 +74,29 @@ void Widget::initButtons()
     setButtonStyle(ui->playlistorderbtn,":/assets/2sucai/playlist-order.png");
     setButtonStyle(ui->nextsongbtn,":/assets/2sucai/nextsong.png");
     setButtonStyle(ui->opendirbtn,":/assets/2sucai/openDir.png");
-    setButtonStyle(ui->pausebtn,":/assets/2sucai/pause.png");
+    setButtonStyle(ui->playingbtn,":/assets/2sucai/playing.png");
     setButtonStyle(ui->prevsongbtn,":/assets/2sucai/prevsong.png");
     setButtonStyle(ui->volumebtn,":/assets/2sucai/volume.png");
+
+    connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
+
+
+}
+
+
+/*处理播放暂停*/
+void Widget::handlePlaySlot()
+{
+    if (m_player->playbackState() == QMediaPlayer::PlayingState)
+    {
+        m_player->pause();
+        ui->playingbtn->setIcon(QIcon(":/assets/2sucai/playing.png"));
+    }
+    else
+    {
+        m_player->play();
+        ui->playingbtn->setIcon(QIcon(":/assets/2sucai/pause.png"));
+    }
 }
 
 Widget::~Widget()

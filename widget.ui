@@ -98,7 +98,7 @@ border:none;
      </widget>
     </item>
     <item>
-     <widget class="QPushButton" name="pausebtn">
+     <widget class="QPushButton" name="playingbtn">
       <property name="minimumSize">
        <size>
         <width>50</width>
