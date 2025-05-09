@@ -41,6 +41,9 @@ public slots:
     /*处理下一首*/
     void handleNextSlot();
 
+    /*处理上一首*/
+    void handlePrevSlot();
+
 private:
     /*设置背景*/
     void setBackGround(const QString&filename);

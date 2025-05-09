@@ -104,9 +104,39 @@ void Widget::initButtons()
     connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
     connect(ui->playlistorderbtn,&QPushButton::clicked,this,&Widget::handleModeSlot);
     connect(ui->nextsongbtn,&QPushButton::clicked,this,&Widget::handleNextSlot);
+    connect(ui->prevsongbtn,&QPushButton::clicked,this,&Widget::handlePrevSlot);
 
 
 
+}
+/*处理上一首*/
+void Widget::handlePrevSlot()
+{
+    /*当前播放的行*/
+    int currentRow = ui->musiclist->currentRow();
+    int prevRow = 0;
+    if (m_mode == ORDER_MODE)
+    {
+        prevRow = currentRow - 1;
+        if (prevRow < 0)
+        {
+            prevRow = ui->musiclist->count()-1;
+        }
+    }
+    else if (m_mode == RANDOM_MODE)
+    {
+        int cnt =0;
+        do
+        {
+        prevRow = rand() % ui->musiclist->count();
+        }while ((currentRow == prevRow) && (cnt <= 3));
+    }
+    else if (m_mode == CIRCLE_MODE)
+    {
+        prevRow = currentRow;
+    }
+    /*设置音乐歌曲列表高亮*/
+    ui->musiclist->setCurrentRow(prevRow);
 }
 
 /*处理下一首*/
