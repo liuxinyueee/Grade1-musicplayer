@@ -55,6 +55,9 @@ private:
 
     /*加载指定文件夹*/
     void loadAppointMusicDir(QString & filepath);
+
+    /*播放音乐*/
+    void startPlayMusic();
 private:
     Ui::Widget *ui;
 
@@ -64,5 +67,8 @@ private:
 
     /*当前播放模式*/
     PLAYMODE m_mode;
+
+    /*音乐文件夹路径（绝对路径）*/
+    QString m_musicDir;
 };
 #endif // WIDGET_H

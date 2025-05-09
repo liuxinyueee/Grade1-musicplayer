@@ -17,6 +17,9 @@
 /*时间函数*/
 #include<time.h>
 
+/*打印调试*/
+#include<QDebug>
+
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
     , m_mode(ORDER_MODE)
@@ -48,8 +51,8 @@ Widget::Widget(QWidget *parent)
     m_player->setSource(QUrl::fromLocalFile(musicPath));
 
     /*加载音乐文件夹*/
-    QString musicDir = "F:\\qt\\musicplayer\\assets\\music";
-    loadAppointMusicDir(musicDir);
+    m_musicDir = "F:\\qt\\musicplayer\\assets\\music";
+    loadAppointMusicDir(m_musicDir);
 
     /*随机数种子*/
     srand(time(NULL));
@@ -109,6 +112,19 @@ void Widget::initButtons()
 
 
 }
+
+/*播放音乐*/
+void Widget::startPlayMusic()
+{
+    QString musicName = ui->musiclist->currentItem()->text();
+    /*音乐的绝对路径*/
+    QString musicAbsPath = m_musicDir +"\\"+ musicName + ".mp3" ;
+    /*加载音乐*/
+    m_player->setSource(QUrl::fromLocalFile(musicAbsPath));
+    /*处理播放音乐*/
+    handlePlaySlot();
+}
+
 /*处理上一首*/
 void Widget::handlePrevSlot()
 {
@@ -137,6 +153,9 @@ void Widget::handlePrevSlot()
     }
     /*设置音乐歌曲列表高亮*/
     ui->musiclist->setCurrentRow(prevRow);
+
+    /*播放音乐*/
+    startPlayMusic();
 }
 
 /*处理下一首*/
@@ -166,6 +185,9 @@ void Widget::handleNextSlot()
         nextRow = currentRow;
     }
     ui->musiclist->setCurrentRow(nextRow);
+
+    /*播放音乐*/
+    startPlayMusic();
 }
 
 /*处理播放模式*/
