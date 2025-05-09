@@ -38,6 +38,9 @@ public slots:
     /*处理播放模式*/
     void handleModeSlot();
 
+    /*处理下一首*/
+    void handleNextSlot();
+
 private:
     /*设置背景*/
     void setBackGround(const QString&filename);

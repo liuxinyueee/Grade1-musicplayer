@@ -14,6 +14,9 @@
 /*对话框*/
 #include<QMessageBox>
 
+/*时间函数*/
+#include<time.h>
+
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
     , m_mode(ORDER_MODE)
@@ -47,6 +50,11 @@ Widget::Widget(QWidget *parent)
     /*加载音乐文件夹*/
     QString musicDir = "F:\\qt\\musicplayer\\assets\\music";
     loadAppointMusicDir(musicDir);
+
+    /*随机数种子*/
+    srand(time(NULL));
+
+
 
 
 }
@@ -95,8 +103,39 @@ void Widget::initButtons()
     /*信号和槽*/
     connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
     connect(ui->playlistorderbtn,&QPushButton::clicked,this,&Widget::handleModeSlot);
+    connect(ui->nextsongbtn,&QPushButton::clicked,this,&Widget::handleNextSlot);
 
 
+
+}
+
+/*处理下一首*/
+void Widget::handleNextSlot()
+{
+    /*当前播放的行*/
+    int currentRow = ui->musiclist->currentRow();
+
+
+
+    int nextRow = 0;
+    if (m_mode == ORDER_MODE)
+    {
+        nextRow = (currentRow + 1) % ui->musiclist->count();
+    }
+    else if (m_mode == RANDOM_MODE)
+    {
+        int cnt = 0;
+        do
+        {
+        nextRow = rand()%ui->musiclist->count();
+        }while((currentRow == nextRow) && (cnt <= 3));
+
+    }
+    else if (m_mode == CIRCLE_MODE)
+    {
+        nextRow = currentRow;
+    }
+    ui->musiclist->setCurrentRow(nextRow);
 }
 
 /*处理播放模式*/
@@ -158,6 +197,8 @@ void Widget::loadAppointMusicDir(QString & filepath)
             ui->musiclist->addItem(element.baseName());
         }
     }
+    /*默认第一行高亮*/
+    ui->musiclist->setCurrentRow(0);
 }
 
 Widget::~Widget()
