@@ -20,9 +20,13 @@
 /*打印调试*/
 #include<QDebug>
 
+/*动画*/
+#include <QPropertyAnimation>
+
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
     , m_mode(ORDER_MODE)
+    ,m_isShowFlag(false)
     , ui(new Ui::Widget)
 {
     ui->setupUi(this);
@@ -108,6 +112,7 @@ void Widget::initButtons()
                                  "border: none;"
                                  "border-radius:20px;"
                                  "background-color:rgba(255,255,255,0.7);}");
+    ui->musiclist->hide();
     /*信号和槽*/
     connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
     connect(ui->playlistorderbtn,&QPushButton::clicked,this,&Widget::handleModeSlot);
@@ -119,9 +124,45 @@ void Widget::initButtons()
 
 }
 
+/*显示动画*/
+void Widget::showAnimation(QWidget * window)
+{
+    QPropertyAnimation animation(window,"pos");
+    /*动画持续时间*/
+    animation.setDuration(100);
+    /*起始坐标*/
+    animation.setStartValue(QPoint(37, -window->height()));
+    /*结束坐标*/
+    animation.setEndValue(QPoint(37, 0));
+    animation.start();
+
+    QEventLoop loop;
+    connect(&animation,&QPropertyAnimation::finished,&loop,&QEventLoop::quit);
+    loop.exec();
+
+}
+
+/*隐藏动画*/
+void Widget::hideAnimation(QWidget * window)
+{
+
+}
+
 /*处理音乐列表的槽*/
 void Widget::handleMusicSlot()
 {
+    if (m_isShowFlag == false)
+    {
+        ui->musiclist->show();
+        /*动画方式出现：渐入效果*/
+        showAnimation(ui->musiclist);
+        m_isShowFlag = true;
+    }
+    else
+    {
+        ui->musiclist->hide();
+        m_isShowFlag = false;
+    }
 
 }
 

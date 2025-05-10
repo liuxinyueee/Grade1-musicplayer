@@ -61,6 +61,12 @@ private:
 
     /*播放音乐*/
     void startPlayMusic();
+
+    /*显示动画*/
+    void showAnimation(QWidget * window);
+
+    /*隐藏动画*/
+    void hideAnimation(QWidget * window);
 private:
     Ui::Widget *ui;
 
@@ -73,5 +79,8 @@ private:
 
     /*音乐文件夹路径（绝对路径）*/
     QString m_musicDir;
+
+    /*列表存在的状态*/
+    bool m_isShowFlag;
 };
 #endif // WIDGET_H
