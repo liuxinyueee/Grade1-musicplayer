@@ -44,6 +44,9 @@ public slots:
     /*处理上一首*/
     void handlePrevSlot();
 
+    /*处理音乐列表的槽*/
+    void handleMusicSlot();
+
 private:
     /*设置背景*/
     void setBackGround(const QString&filename);

@@ -43,17 +43,19 @@ static constexpr auto qt_meta_stringdata_CLASSWidgetENDCLASS = QtMocHelpers::str
     "",
     "handleModeSlot",
     "handleNextSlot",
-    "handlePrevSlot"
+    "handlePrevSlot",
+    "handleMusicSlot"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSWidgetENDCLASS_t {
-    uint offsetsAndSizes[12];
+    uint offsetsAndSizes[14];
     char stringdata0[7];
     char stringdata1[15];
     char stringdata2[1];
     char stringdata3[15];
     char stringdata4[15];
     char stringdata5[15];
+    char stringdata6[16];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSWidgetENDCLASS_t::offsetsAndSizes) + ofs), len 
@@ -64,14 +66,16 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSWidgetENDCLASS_t qt_meta_string
         QT_MOC_LITERAL(22, 0),  // ""
         QT_MOC_LITERAL(23, 14),  // "handleModeSlot"
         QT_MOC_LITERAL(38, 14),  // "handleNextSlot"
-        QT_MOC_LITERAL(53, 14)   // "handlePrevSlot"
+        QT_MOC_LITERAL(53, 14),  // "handlePrevSlot"
+        QT_MOC_LITERAL(68, 15)   // "handleMusicSlot"
     },
     "Widget",
     "handlePlaySlot",
     "",
     "handleModeSlot",
     "handleNextSlot",
-    "handlePrevSlot"
+    "handlePrevSlot",
+    "handleMusicSlot"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -83,7 +87,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSWidgetENDCLASS[] = {
       11,       // revision
        0,       // classname
        0,    0, // classinfo
-       4,   14, // methods
+       5,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -91,12 +95,14 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSWidgetENDCLASS[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   38,    2, 0x0a,    1 /* Public */,
-       3,    0,   39,    2, 0x0a,    2 /* Public */,
-       4,    0,   40,    2, 0x0a,    3 /* Public */,
-       5,    0,   41,    2, 0x0a,    4 /* Public */,
+       1,    0,   44,    2, 0x0a,    1 /* Public */,
+       3,    0,   45,    2, 0x0a,    2 /* Public */,
+       4,    0,   46,    2, 0x0a,    3 /* Public */,
+       5,    0,   47,    2, 0x0a,    4 /* Public */,
+       6,    0,   48,    2, 0x0a,    5 /* Public */,
 
  // slots: parameters
+    QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
@@ -121,6 +127,8 @@ Q_CONSTINIT const QMetaObject Widget::staticMetaObject = { {
         // method 'handleNextSlot'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'handlePrevSlot'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'handleMusicSlot'
         QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
@@ -136,6 +144,7 @@ void Widget::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void
         case 1: _t->handleModeSlot(); break;
         case 2: _t->handleNextSlot(); break;
         case 3: _t->handlePrevSlot(); break;
+        case 4: _t->handleMusicSlot(); break;
         default: ;
         }
     }
@@ -161,13 +170,13 @@ int Widget::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 5;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 5;
     }
     return _id;
 }

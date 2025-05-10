@@ -103,13 +103,25 @@ void Widget::initButtons()
     setButtonStyle(ui->prevsongbtn,":/assets/2sucai/prevsong.png");
     setButtonStyle(ui->volumebtn,":/assets/2sucai/volume.png");
 
+
+    ui->musiclist->setStyleSheet("QListWidget{"
+                                 "border: none;"
+                                 "border-radius:20px;"
+                                 "background-color:rgba(255,255,255,0.7);}");
     /*信号和槽*/
     connect(ui->playingbtn,&QPushButton::clicked,this,&Widget::handlePlaySlot);
     connect(ui->playlistorderbtn,&QPushButton::clicked,this,&Widget::handleModeSlot);
     connect(ui->nextsongbtn,&QPushButton::clicked,this,&Widget::handleNextSlot);
     connect(ui->prevsongbtn,&QPushButton::clicked,this,&Widget::handlePrevSlot);
+    connect(ui->opendirbtn,&QPushButton::clicked,this,&Widget::handleMusicSlot);
 
 
+
+}
+
+/*处理音乐列表的槽*/
+void Widget::handleMusicSlot()
+{
 
 }
 

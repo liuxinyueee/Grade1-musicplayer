@@ -159,8 +159,8 @@ border:none;
   <widget class="QListWidget" name="musiclist">
    <property name="geometry">
     <rect>
-     <x>35</x>
-     <y>20</y>
+     <x>40</x>
+     <y>10</y>
      <width>371</width>
      <height>131</height>
     </rect>

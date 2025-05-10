@@ -92,7 +92,7 @@ public:
 
         musiclist = new QListWidget(Widget);
         musiclist->setObjectName("musiclist");
-        musiclist->setGeometry(QRect(35, 20, 371, 131));
+        musiclist->setGeometry(QRect(40, 10, 371, 131));
 
         retranslateUi(Widget);
 
