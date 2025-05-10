@@ -33,3 +33,5 @@ RESOURCES += \
     assets.qrc \
     assets.qrc \
     assets.qrc
+
+DISTFILES +=

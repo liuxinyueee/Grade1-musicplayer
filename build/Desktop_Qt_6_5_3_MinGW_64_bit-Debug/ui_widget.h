@@ -28,7 +28,7 @@ public:
     QPushButton *prevsongbtn;
     QPushButton *playingbtn;
     QPushButton *nextsongbtn;
-    QPushButton *volumebtn;
+    QPushButton *prettybtn;
     QListWidget *musiclist;
 
     void setupUi(QWidget *Widget)
@@ -83,12 +83,13 @@ public:
 
         horizontalLayout_2->addWidget(nextsongbtn);
 
-        volumebtn = new QPushButton(layoutWidget);
-        volumebtn->setObjectName("volumebtn");
-        volumebtn->setMinimumSize(QSize(50, 50));
-        volumebtn->setMaximumSize(QSize(32, 32));
+        prettybtn = new QPushButton(layoutWidget);
+        prettybtn->setObjectName("prettybtn");
+        prettybtn->setMinimumSize(QSize(50, 50));
+        prettybtn->setMaximumSize(QSize(32, 32));
+        prettybtn->setStyleSheet(QString::fromUtf8("background-image: url(:/assets/2sucai/cake.png);"));
 
-        horizontalLayout_2->addWidget(volumebtn);
+        horizontalLayout_2->addWidget(prettybtn);
 
         musiclist = new QListWidget(Widget);
         musiclist->setObjectName("musiclist");
@@ -107,7 +108,7 @@ public:
         prevsongbtn->setText(QString());
         playingbtn->setText(QString());
         nextsongbtn->setText(QString());
-        volumebtn->setText(QString());
+        prettybtn->setText(QString());
     } // retranslateUi
 
 };

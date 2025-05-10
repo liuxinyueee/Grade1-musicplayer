@@ -104,6 +104,7 @@ compiler_rcc_clean:
 	-$(DEL_FILE) release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp release\qrc_assets.cpp
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -111,14 +112,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -126,14 +128,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -141,14 +144,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -156,14 +160,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -171,14 +176,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -186,14 +192,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -201,14 +208,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -216,14 +224,15 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
 
 release/qrc_assets.cpp: ../../assets.qrc \
 		C:/Qt/6.5.3/mingw_64/bin/rcc.exe \
+		../../assets/2sucai/cake.png \
 		../../assets/2sucai/playlist-repeat.png \
 		../../assets/2sucai/playlist-random.png \
 		../../assets/2sucai/nextsong.png \
@@ -231,8 +240,8 @@ release/qrc_assets.cpp: ../../assets.qrc \
 		../../assets/2sucai/prevsong.png \
 		../../assets/2sucai/pause.png \
 		../../assets/2sucai/playlist-repeatonce.png \
-		../../assets/2sucai/volume.png \
 		../../assets/2sucai/playlist-order.png \
+		../../assets/2sucai/MAYDAY\ Plus.png \
 		../../assets/2sucai/playing.png \
 		../../assets/2sucai/background.jpg
 	C:\Qt\6.5.3\mingw_64\bin\rcc.exe -name assets --no-zstd ..\..\assets.qrc -o release\qrc_assets.cpp
@@ -870,9 +879,39 @@ release/widget.o: ../../widget.cpp ../../widget.h \
 		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayout.h \
 		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayoutitem.h \
 		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qgridlayout.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/QListWidget \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistwidget.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistview.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemview.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qframe.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qabstractitemmodel.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qitemselectionmodel.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qstyleoption.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
+		C:/Qt/6.5.3/mingw_64/include/QtGui/qvalidator.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qregularexpression.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qslider.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractslider.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qstyle.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabbar.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabwidget.h \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qrubberband.h \
 		C:/Qt/6.5.3/mingw_64/include/QtGui/QIcon \
 		C:/Qt/6.5.3/mingw_64/include/QtGui/QPixmap \
-		C:/Qt/6.5.3/mingw_64/include/QtGui/QPalette
+		C:/Qt/6.5.3/mingw_64/include/QtGui/QPalette \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/QDir \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/QFile \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/QFileInfo \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/QMessageBox \
+		C:/Qt/6.5.3/mingw_64/include/QtWidgets/qmessagebox.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/QDebug \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/QPropertyAnimation \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qpropertyanimation.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qvariantanimation.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qabstractanimation.h \
+		C:/Qt/6.5.3/mingw_64/include/QtCore/qeasingcurve.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\widget.o ..\..\widget.cpp
 
 release/qrc_assets.o: release/qrc_assets.cpp 

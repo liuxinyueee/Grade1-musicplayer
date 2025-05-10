@@ -136,7 +136,7 @@ border:none;
      </widget>
     </item>
     <item>
-     <widget class="QPushButton" name="volumebtn">
+     <widget class="QPushButton" name="prettybtn">
       <property name="minimumSize">
        <size>
         <width>50</width>
@@ -148,6 +148,9 @@ border:none;
         <width>32</width>
         <height>32</height>
        </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/assets/2sucai/cake.png);</string>
       </property>
       <property name="text">
        <string/>

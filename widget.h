@@ -23,6 +23,12 @@ enum PLAYMODE
     LIST_MODE
 };
 
+enum PICMODE
+{
+    CAKE_MODE,
+    MAYDAY_MODE
+};
+
 class Widget : public QWidget
 {
     Q_OBJECT
@@ -46,6 +52,10 @@ public slots:
 
     /*处理音乐列表的槽*/
     void handleMusicSlot();
+
+    /*切换图片*/
+    void handlePictureSlot();
+
 
 private:
     /*设置背景*/
@@ -82,5 +92,10 @@ private:
 
     /*列表存在的状态*/
     bool m_isShowFlag;
+
+    /*显示漂亮图片*/
+    PICMODE m_picmode;
+
+
 };
 #endif // WIDGET_H

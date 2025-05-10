@@ -105,7 +105,8 @@ void Widget::initButtons()
     setButtonStyle(ui->opendirbtn,":/assets/2sucai/openDir.png");
     setButtonStyle(ui->playingbtn,":/assets/2sucai/playing.png");
     setButtonStyle(ui->prevsongbtn,":/assets/2sucai/prevsong.png");
-    setButtonStyle(ui->volumebtn,":/assets/2sucai/volume.png");
+    setButtonStyle(ui->prettybtn,":/assets/2sucai/cake.png");
+
 
 
     ui->musiclist->setStyleSheet("QListWidget{"
@@ -119,6 +120,7 @@ void Widget::initButtons()
     connect(ui->nextsongbtn,&QPushButton::clicked,this,&Widget::handleNextSlot);
     connect(ui->prevsongbtn,&QPushButton::clicked,this,&Widget::handlePrevSlot);
     connect(ui->opendirbtn,&QPushButton::clicked,this,&Widget::handleMusicSlot);
+    connect(ui->prettybtn,&QPushButton::clicked,this,&Widget::handlePictureSlot);
 
 
 
@@ -319,6 +321,22 @@ void Widget::loadAppointMusicDir(QString & filepath)
     /*默认第一行高亮*/
     ui->musiclist->setCurrentRow(0);
 }
+
+/*切换图片*/
+void Widget::handlePictureSlot()
+{
+    if (m_picmode == CAKE_MODE)
+    {
+        m_picmode = MAYDAY_MODE;
+        ui->prettybtn->setIcon(QIcon(":/assets/2sucai/MAYDAY Plus.png"));
+    }
+    else
+    {
+        m_picmode = CAKE_MODE;
+        ui->prettybtn->setIcon(QIcon(":/assets/2sucai/cake.png"));
+    }
+}
+
 
 Widget::~Widget()
 {
