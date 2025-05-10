@@ -129,7 +129,7 @@ void Widget::showAnimation(QWidget * window)
 {
     QPropertyAnimation animation(window,"pos");
     /*动画持续时间*/
-    animation.setDuration(100);
+    animation.setDuration(250);
     /*起始坐标*/
     animation.setStartValue(QPoint(37, -window->height()));
     /*结束坐标*/
@@ -145,6 +145,18 @@ void Widget::showAnimation(QWidget * window)
 /*隐藏动画*/
 void Widget::hideAnimation(QWidget * window)
 {
+    QPropertyAnimation animation(window,"pos");
+    /*动画持续时间*/
+    animation.setDuration(250);
+    /*起始坐标*/
+    animation.setStartValue(QPoint(37, 0));
+    /*结束坐标*/
+    animation.setEndValue(QPoint(37, -window->height()));
+    animation.start();
+
+    QEventLoop loop;
+    connect(&animation,&QPropertyAnimation::finished,&loop,&QEventLoop::quit);
+    loop.exec();
 
 }
 
@@ -160,6 +172,8 @@ void Widget::handleMusicSlot()
     }
     else
     {
+        /*动画方式隐藏：渐出效果*/
+        hideAnimation(ui->musiclist);
         ui->musiclist->hide();
         m_isShowFlag = false;
     }
